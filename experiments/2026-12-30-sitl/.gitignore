@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.BIN
+*.bin
+*.ulg
+*.tlog
+*.log
+*.zip
+.env*
+venv/
+.venv/
+ap/validation/*_w?_r*/
+ap/realtime/*_w?_r*/
+px4/validation/*_w?_r*/
+paired_check/*/*_w?_r*/
+no_wind/records/
+runs/
